@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+<link rel="stylesheet" href="style.css">
+
+    <title>smart-Culture</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="preloader-overlay">
+    <div class="loader">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+<header>
+
+
+<section class="navbar">
+  <div class="logo">
+    <a href="index.html"><h1 style="cursor: pointer; margin-bottom: none;">smart</h1></a>
+  </div>
+  <div class="nav">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="actualiter.html">Actualités</a></li>
+      <li><a href="meteo.html">Meteo</a></li>
+      <li><a href="culture.html" class="active">Culture</a></li>
+      <li><a href="citation.html">Citation</a></li>
+    </ul>
+  </div>
+  <div class="dons">
+    <li><a href="contact.html">Contact</a></li>
+    <a href="dons.html"><button>Faire un Don</button></a>
+  </div>
+</section>
+
+</header>
+
+<section class="categories-panel">
+    <h2>Explorer par Thème</h2>
+    
+    <nav class="categories-nav" aria-label="Filtrage du contenu culturel">
+        <ul class="category-list">
+           
+            <li class="category-item active" data-filter="afrique">
+                <a href="#">Afrique (Origines & Empires)</a>
+            </li>
+            
+            <li class="category-item" data-filter="asie">
+                <a href="#">Asie (Route de la Soie)</a>
+            </li>
+            <li class="category-item" data-filter="science">
+                <a href="#">Science & Innovation</a>
+            </li>
+        </ul>
+    </nav>
+    
+</section>
+
+
+<main> 
+<section class="hero2">
+<div data-category="afrique"  class="afique"> 
+
+<h1 class="big">Histoire de l Afrique</h1>
+<div class="story fade-ino" >
+<h3>🌍 Chapitre 1 : Le Berceau de l'Humanité (Préhistoire à 3000 av. J.-C.)</h3>
+
+<p>L'histoire de l'Afrique ne commence pas avec les royaumes, mais avec l'histoire de l'humanité elle-même</p>
+<ul>
+    <li>L'Aube de l'Homme : L'Afrique de l'Est (vallée du Rift) est le lieu de naissance de l'humanité, il y a des millions d'années. Des hominidés comme "Lucy" ont marché ici bien avant que tout autre continent ne soit peuplé. L'Afrique est le point de départ de la Grande Migration qui a peuplé le reste du monde.</li>
+    <li>Les Premiers Innovateurs : Pendant des milliers d'années, les peuples africains ont développé l'agriculture, l'élevage et l'artisanat, sans attendre aucune influence extérieure.</li>
+</ul>
+
+
+
+<h3>👑 Chapitre 2 : La Gloire des Royaumes Antiques (3000 av. J.-C. – 600 apr. J.-C.)</h3>
+<p>Pendant que l'Europe est encore dans l'âge de pierre, de puissantes civilisations florissent en Afrique, principalement autour du Nil.</p>
+<h4> 1 L'Égypte Pharaonique (c. 3100 – 30 av. J.-C.)</h4>
+<p>
+L'Égypte n'est pas seulement une civilisation africaine, elle est l'une des plus anciennes et des plus durables du monde.</p>
+<ul>
+    <li>L'Héritage architectural : Les pyramides et les temples de Louxor témoignent d'une ingénierie et d'une organisation sociale inégalées.</li>
+    <li>Culture et savoir : Les Égyptiens ont inventé l'écriture hiéroglyphique, développé la médecine, l'astronomie et la géométrie.</li>
+</ul>
+
+<h4>2 Koush (Nubie) et Méroé (c. 2500 av. J.-C. – 350 apr. J.-C.)</h4>
+<p>Au sud de l'Égypte, le royaume de Koush (dans l'actuel Soudan) était si puissant qu'il a conquis et dirigé l'Égypte pendant près d'un siècle (la XXVᵉ dynastie, ou dynastie Koushite).</p>
+<ul>
+    <li>
+        Méroé, l'âge du fer : Plus tard, le centre du pouvoir se déplace à Méroé, qui devient un centre majeur de production et de commerce du fer, développant son propre alphabet et sa propre architecture pyramidale unique.
+    </li>
+</ul>
+ 
+<h4>3. Le Royaume d'Axoum (Éthiopie) (c. 100 – 940 apr. J.-C.)</h4>
+<p>Axoum dominait le commerce entre l'Inde, l'Arabie et l'Empire romain.</p>
+<ul>
+ 
+    <li>Une Puissance maritime : Son port d'Adoulis était une plaque tournante de l'or, de l'encens et de l'ivoire.</li>
+    <li>Conversion majeure : Axoum est l'une des premières grandes puissances au monde à se convertir officiellement au Christianisme au IVᵉ siècle.</li>
+</ul>
+
+<h3>🕌 Chapitre 3 : Les Grands Empires d'Or et de Savoir (600 – 1500)</h3>
+<p>Cette période est marquée par l'émergence d'empires subsahariens fabuleux, construits sur le commerce transsaharien.</p>
+<h4>1. Ghana (c. 300 – 1200)</h4>
+<p>Situé entre le fleuve Sénégal et le Niger, l'Empire du Ghana est le premier des grands royaumes ouest-africains.</p>
+<ul>
+    <li>L'Empire de l'Or et du Sel : Sa richesse provenait du contrôle du commerce du sel (venant du Sahara) et de l'or (venant du sud), échangés contre des textiles et d'autres biens.</li>
+
+</ul>
+<h4>2. Mali (c. 1230 – 1600)</h4>
+<p>L'Empire du Mali a succédé au Ghana et a atteint son apogée sous le règne de l'empereur Mansa Moussa (début du XIVᵉ siècle).</p>
+<ul>
+    <li>Le Mythe de la Richesse : Mansa Moussa est souvent considéré comme l'homme le plus riche de tous les temps. Son pèlerinage à La Mecque en 1324 fut si extravagant qu'il aurait dévalué l'or en Égypte pendant des années.</li>
+    <li>Tombouctou, le Centre du Savoir : Cette ville devient un pôle intellectuel renommé, abritant des universités, des bibliothèques et des mosquées. Des milliers de manuscrits y étaient écrits et conservés.</li>
+</ul>
+<h4>3. Songhaï (c. 1464 – 1591)</h4>
+<p>Le Songhaï, avec sa capitale à Gao, a pris le relais du Mali, étendant son contrôle commercial et militaire. C'était un état islamique centralisé qui valorisait l'éducation et le commerce.</p>
+<h4>L'Afrique du Sud et de l'Est</h4>
+<p>Pendant ce temps, dans le sud, la civilisation de Grand Zimbabwe (c. 1100–1450) construisait de vastes cités de pierre, et sur la côte est, les cités-États Swahilies (comme Kilwa et Mombasa) prospéraient grâce au commerce maritime avec l'Inde et la Chine.</p>
+
+<h3>💔 Chapitre 4 : La Tragédie et la Résistance (1500 – 1880)</h3>
+<p>L'arrivée des puissances européennes a marqué un tournant brutal et dévastateur.</p>
+<ul>
+    <li>L'Esclavage Transatlantique : Initiée par les Portugais puis par d'autres nations européennes, la traite négrière a déplacé plus de 12 millions d'Africains vers les Amériques. Ce commerce a siphonné la force vive du continent, déstabilisé les structures sociales et économiques, et semé le chaos dans les royaumes côtiers.</li>
+    <li>La Résilience des Royaumes : Malgré cela, de puissants royaumes ont résisté ou ont adapté leurs structures, notamment le royaume du Kongo, l'Empire Ashanti (Ghana), ou les royaumes Yorubas (Nigeria).</li>
+</ul>
+<h3>⚔️ Chapitre 5 : Le Découpage et la Colonisation (1884 – 1960)</h3>
+<ul><li>La Conférence de Berlin (1884-1885) : Sans la moindre participation africaine, les puissances européennes se sont réunies à Berlin pour découper arbitrairement le continent en colonies, ignorant les frontières ethniques et culturelles existantes.</li>
+  <li>L'Exploitation : L'ère coloniale est marquée par l'exploitation brutale des ressources (caoutchouc, minerais, coton) et par la création de systèmes sociaux raciaux pour maintenir la domination.</li>
+    <li>Résistance Armée : L'Afrique ne s'est pas soumise sans combat. Des figures comme la reine Ranavalona III (Madagascar), Menelik II (Éthiopie, qui a écrasé l'Italie à Adoua en 1896, la seule victoire africaine majeure contre une puissance coloniale), et la guerre des Majie Majie (Tanzanie) ont marqué la résistance féroce à l'occupation.</li>
+</ul>
+
+<h3>🌟 Chapitre 6 : L'Aube des Indépendances et l'Afrique d'Aujourd'hui (1957 – Présent)</h3>
+<ul>
+    <li>La Vague d'Indépendance : Le Ghana, sous la direction de Kwame Nkrumah, devient la première nation subsaharienne à obtenir son indépendance en 1957. C'est le signal de départ pour le reste du continent, avec la majorité des pays africains devenant indépendants au début des années 1960.</li>
+    <li>Les Défis : L'héritage colonial a laissé des frontières arbitraires, des économies axées sur l'exportation de matières premières, et des tensions ethniques exacerbées. Les premières décennies ont été marquées par des coups d'État et des conflits civils.</li>
+    <li>L'Espoir du Nouveau Siècle : Aujourd'hui, l'Afrique est le continent qui connaît la croissance démographique et économique la plus rapide au monde. Elle est un moteur d'innovation dans la technologie mobile (fintech, santé) et possède un rôle culturel mondial de plus en plus dominant.</li>
+</ul>
+
+
+<p>Absolument ! L'histoire de l'Afrique est la plus longue, la plus riche et la plus fascinante de l'humanité. C'est l'histoire de notre propre origine, parsemée d'empires puissants, d'innovations profondes et d'une résilience incroyable.
+</p>
+</div>
+
+<div class="story-conclusion">
+    
+    <h3>🔍 Continuer l'Exploration : L'Héritage des Idées</h3>
+    
+    <p>
+        Et ensuite La science, le commerce et les chiffres (comme le Zéro) ont transité via les Empires d'Afrique et du Moyen-Orient. Découvrez comment ces échanges ont mené à l'Âge d'Or de la Science et à la Révolution Industrielle.
+    </p>
+
+    <button class="cta-scroll-up" data-target-filter="science">
+        Explorer Science & Innovation
+    </button>
+    
+    <button class="cta-scroll-up back-to-top">
+        ← Retourner aux Catégories
+    </button>
+</div>
+</div>
+<section class="hero-asie fade-ino" data-category="asie">
+    
+    <div class="asie-intro">
+        <h1>L'Asie, le Carrefour du Monde</h1>
+        <p>
+            Bien au-delà du commerce de la soie, les routes terrestres et maritimes d'Asie furent les premières autoroutes de l'information, diffusant les idées, les religions et les innovations entre l'Est et l'Ouest.
+        </p>
+    </div>
+
+    <div class="route-de-la-soie-container">
+        
+        <div class="route-point start-point">
+            <h2>🇨🇳 1. Le Point de Départ : Chang'an (Xi'an)</h2>
+            <figure class="fact-box">
+                <img src="pexels-rain-lu-452606747-28678710.jpg" alt="Vieille ville de Xi'an" />
+                <figcaption>Capitale des dynasties chinoises, point de départ de la route.</figcaption>
+            </figure>
+            <p>
+                Cœur des Empires Han et Tang, Chang'an (aujourd'hui Xi'an) était la plus grande ville du monde. Les soies, la céramique et les épices chinoises partaient d'ici vers l'Ouest. C'était un centre cosmopolite où les marchands de tout le continent se rencontraient.
+            </p>
+        </div>
+
+        <div class="route-point exchange-point">
+            <h2>🌍 2. L'Échange Central : Samarcande et Boukhara</h2>
+            <p>
+                Situées en Asie centrale (Ouzbékistan), Samarcande et Boukhara étaient les plaques tournantes essentielles où les marchandises changeaient de mains. Plus que de simples marchés, ces villes étaient des centres intellectuels majeurs.
+            </p>
+            <ul>
+                <li>**Transfert de Savoir :** L'astronomie, la médecine et les mathématiques islamiques y ont atteint des sommets, souvent enrichies par des influences indiennes.</li>
+                <li>**Le Papier :** C'est ici que le secret de la fabrication du papier, inventé en Chine, a été transféré vers l'Ouest au VIIIᵉ siècle, révolutionnant la diffusion du savoir.</li>
+            </ul>
+        </div>
+
+        <div class="route-point innovation-point">
+            <h2>🇮🇳 3. La Route Maritime : L'Inde et les épices</h2>
+            <figure class="fact-box">
+                <img src="Delcampe - La marketplace des collectionneurs.jpeg" alt="Marché aux épices en Inde" />
+                <figcaption>L'Inde, fournisseur majeur des épices et pierres précieuses.</figcaption>
+            </figure>
+            <p>
+                La Route de la Soie n'était pas seulement terrestre. Les routes maritimes reliaient l'Inde (épices, coton, pierres précieuses) à l'Arabie et l'Afrique de l'Est. Ces échanges ont créé la puissante culture Swahilie sur la côte africaine.
+            </p>
+        </div>
+        
+        <div class="route-point end-point">
+            <h2>🇹🇷 4. Le Terminal Occidental : Constantinople</h2>
+            <p>
+                Le point d'arrivée de la Route de la Soie, Constantinople (Istanbul), contrôlait l'accès à l'Europe. C'est ici que l'Empire Byzantin jouait le rôle d'intermédiaire entre l'Asie et la Méditerranée, faisant la fortune de la ville.
+            </p>
+        </div>
+
+    <button class="cta-scroll-up back-to-top">
+        ← Retourner aux Catégories
+    </button>
+    </div>
+</section>
+
+<section class="hero-science fade-ino" data-category="science">
+    <div class="science-container">
+        <h1>L'Arbre des Savoirs : Science et Innovation à travers les Âges</h1>
+        <p class="intro-science">
+            De la Pyramide de Djoser à l'ordinateur quantique, l'histoire humaine est un flux continu d'inventions et de découvertes qui ont redéfini notre réalité. Cette ligne du temps trace les moments pivots du progrès mondial.
+        </p>
+
+        <div class="timeline-science">
+
+            <div class="timeline-event">
+                <h2>📐 Antiquité : Les Fondations (c. 3000 av. J.-C. – 500)</h2>
+                <div class="event-content">
+                    <p>
+                        L'Antiquité n'a pas seulement posé les bases de notre organisation sociale et politique, elle a surtout établi les fondations de la **géométrie, de l'ingénierie et de la médecine**. Les réalisations étaient souvent motivées par des besoins pratiques : irrigation, agriculture, et construction monumentale. L'Inde ancienne excellait en mathématiques, notamment dans la conceptualisation du zéro.
+                    </p>
+                    <ul class="key-facts">
+                        <li>**Égypte Antique (c. 2600 av. J.-C.) :** Maîtrise de la géométrie et de la topographie pour la construction des Pyramides. L'usage de systèmes d'irrigation complexes montre une compréhension avancée de l'hydrologie.</li>
+                        <li>**Grèce Antique (c. 300 av. J.-C.) :** Euclide systématise la géométrie dans ses *Éléments*. Archimède découvre le principe de la flottabilité et invente la vis sans fin pour le pompage de l'eau.</li>
+                        <li>**Chine (c. 100) :** Invention de la première boussole magnétique (bien qu'utilisée initialement pour la divination) et du sismographe par Zhang Heng.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-event">
+                <h2>✨ L'Âge d'Or Islamique (c. 750 – 1250)</h2>
+                <div class="event-content">
+                    <figure class="fact-box-science">
+                        <img src="Cette section présente des ressources axées sur les mathématiques, les sciences et les technologies_ - http___rire.ctreq.qc.ca_ressources_mathematiques-sciences_" alt="Illustration d'Al-Khwarizmi travaillant sur des chiffres" />
+                        <figcaption>Al-Khwarizmi, dont le nom a donné le mot Algorithme, systématisa l'Algèbre.</figcaption>
+                    </figure>
+                    <p>
+                        Cette période, souvent appelée la Renaissance Islamique, fut un pont crucial entre le savoir antique et l'Europe médiévale. Le Califat Abbaside a investi massivement dans la traduction (Maison de la Sagesse à Bagdad) et l'expérimentation. Les scientifiques n'étaient pas seulement des théoriciens ; ils étaient des observateurs rigoureux, posant les bases de la méthode expérimentale.
+                    </p>
+                    <ul class="key-facts">
+                        <li>**Mathématiques (IXe siècle) :** Al-Khwarizmi introduit les **chiffres indiens** (dont le zéro, indispensable au calcul moderne) en Occident et fonde l'**Algèbre** (dérivé du mot arabe *al-jabr*).</li>
+                        <li>**Médecine :** Avicenne (Ibn Sina) écrit le *Canon de la Médecine*, qui restera le texte de référence en Europe pendant six siècles. Il est un pionnier de la quarantaine.</li>
+                        <li>**Optique (XIe siècle) :** Ibn al-Haytham (Alhazen) pose les bases de l'optique moderne et démontre que la lumière est réfléchie par les objets avant d'atteindre l'œil, invalidant les théories grecques de la vision.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-event">
+                <h2>🎨 La Renaissance et l'Éveil (c. 1400 – 1700)</h2>
+                <div class="event-content">
+                    <p>
+                        La Renaissance a marqué un retour à l'observation directe du monde, inspirée par la redécouverte des textes classiques grecs et arabes. Des figures comme Léonard de Vinci ont incarné l'union de l'art, de l'anatomie et de l'ingénierie, créant des prototypes de machines volantes et des études anatomiques révolutionnaires.
+                    </p>
+                    <ul class="key-facts">
+                        <li>**Gutenberg (c. 1440) :** L'invention de l'Imprimerie à caractères mobiles révolutionne la diffusion du savoir à une échelle jamais vue, rendant les textes scientifiques accessibles.</li>
+                        <li>**Vesale (1543) :** Il révolutionne l'anatomie humaine grâce à ses dissections et publications détaillées, corrigeant des erreurs vieilles de 1500 ans.</li>
+                        <li>**Copernic (1543) :** Le modèle héliocentrique (le Soleil au centre du système), remet en question la doctrine cosmologique de Ptolémée et initie la Révolution Scientifique.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-event">
+                <h2>💡 Révolution Scientifique (c. 1650 – 1800)</h2>
+                <div class="event-content">
+                    <p>
+                        C'est l'âge où la science est devenue une discipline rigoureuse, basée sur la preuve et le raisonnement mathématique. Des institutions comme la Royal Society ont été créées pour favoriser l'échange de connaissances. L'univers n'est plus vu comme mystique, mais comme une machine complexe régie par des lois mathématiques.
+                    </p>
+                    <ul class="key-facts">
+                        <li>**Newton (1687) :** Publication des lois du mouvement et de la Gravitation Universelle. Ces travaux ont unifié la physique terrestre et céleste, fournissant la première description cohérente du fonctionnement de l'univers.</li>
+                        <li>**Galilée (début 1600s) :** Amélioration du télescope et premières observations soutenant Copernic, marquant la naissance de la physique expérimentale moderne.</li>
+                        <li>**Lavoisier (fin 1700s) :** Fondateur de la chimie moderne ; il prouve le rôle de l'oxygène dans la combustion et établit la loi de la conservation de la masse.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-event">
+                <h2>🚂 Révolution Industrielle (c. 1800 – 1900)</h2>
+                <div class="event-content">
+                    <p>
+                        La science s'applique directement à l'industrie, transformant la société à une vitesse inédite. L'énergie, la production de masse et l'urbanisation sont au cœur des innovations. Les sciences de la vie connaissent également un essor spectaculaire, notamment avec la compréhension des maladies.
+                    </p>
+                    <ul class="key-facts">
+                        <li>**Darwin (1859) :** Publication de *L'Origine des espèces*, introduisant la théorie de l'évolution par sélection naturelle, qui a eu un impact profond sur la biologie et la philosophie.</li>
+                        <li>**Pasteur (1860s) :** Développement de la pasteurisation, découverte du rôle des microbes dans les maladies et mise au point de vaccins, sauvant des millions de vies.</li>
+                        <li>**Maxwell (1865) :** Formulation des équations de l'électromagnétisme, jetant les bases de l'électricité moderne, de la radio et des télécommunications.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-event">
+                <h2>⚛️ L'Ère Atomique et Quantique (c. 1900 – Aujourd'hui)</h2>
+                <div class="event-content">
+                    <p>
+                        Le XXe siècle est défini par la physique qui a démantelé la vision classique du monde, menant à des inventions qui ont façonné l'ère de l'information. La science devient globale, la recherche est de plus en plus collaborative et interdisciplinaire.
+                    </p>
+                    <ul class="key-facts">
+                        <li>**Einstein (1905) :** Théorie de la Relativité Restreinte ($E=mc^2$), changeant notre compréhension de l'espace, du temps et de l'énergie.</li>
+                        <li>**Le Découverte de la Pénicilline (1928) :** La découverte par Fleming de l'antibiotique qui a révolutionné la médecine moderne et la lutte contre les infections.</li>
+                        <li>**Le Transistor (1947) :** Invention clé qui a permis la miniaturisation de l'électronique et la naissance de l'informatique personnelle.</li>
+                        <li>**L'Internet (1969 - 1990) :** L'ARPANET, puis le World Wide Web (inventé par Tim Berners-Lee), reliant le savoir mondial.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+    <button class="cta-scroll-up back-to-top">
+        ← Retourner aux Catégories
+    </button>
+    </div>
+</section>
+
+</section>
+<section id="quiz-section">
+    <div class="quiz-box">
+        
+        <h2 id="quiz-title">Quiz de Connaissances !</h2>
+        
+        <div id="quiz-questions-container">
+            <p class="loading-message">Chargement du quiz...</p>
+        </div>
+        
+        <button id="submit-quiz-btn" style="display:none;">Soumettre et Voir mon Score</button>
+        
+        <div id="quiz-result-area" class="result-area"></div>
+        
+    </div>
+</section>
+
+</main>
+
+
+
+<footer>
+<section class="footer1">
+    <div class="logos">
+<h1  class="lo">SMART-Info</h1 >
+<p>suis les info partout</p>
+
+<div class="icons">
+    <i class="fa-brands fa-instagram"></i>
+    <i class="fa-brands fa-tiktok"></i>
+</div>
+
+    </div>
+<div class="center">
+<div class="links">
+    <ul>
+        <li> <a href="#">about</a></li>
+                <li> <a href="#">Services</a></li>
+                        <li> <a href="#">FaQ</a></li>
+        <li> <a href="#">Support</a></li>
+                <li> <a href="#">Blog</a></li>
+    </ul>
+<div class="texte">  <h3 class="abo">About Us</h3>
+    <p>Smart Info est une plateforme culturelle dynamique <br> conçue pour présenter l'histoire mondiale de manière <br> intelligente et interactive.. <br></p></div>
+  
+</div>
+
+</div>
+<div class="loc">
+
+
+
+</div>
+</section>
+<section class="footer2">
+<div class="links">
+    <a href="#">contact@smartinfo.com</a>
+<a href="#">Mentions légales</a>
+<a href="#">Confidentialité</a>
+</div>
+<div class="legal">
+<p>© 2025 SMART-Info — Tous droits réservés.</p>
+</div>
+
+</section>
+
+
+
+</footer>
+
+<script src="style.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <title>smart-contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+<div id="preloader-overlay">
+    <div class="loader">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+<header>
+
+
+<section class="navbar">
+  <div class="logo">
+    <a href="index.html"><h1 style="cursor: pointer; margin-bottom: none;">smart</h1></a>
+  </div>
+  <div class="nav">
+    <ul>
+      <li><a href="index.html" >Accueil</a></li>
+      <li><a href="actualiter.html">Actualités</a></li>
+      <li><a href="meteo.html">Meteo</a></li>
+      <li><a href="culture.html">Culture</a></li>
+      <li><a href="citation.html">Citation</a></li>
+    </ul>
+  </div>
+  <div class="dons">
+    <li><a href="contact.html" class="active">Contact</a></li>
+    <a href="dons.html"><button>Faire un Don</button></a>
+  </div>
+</section>
+</header>
+
+<section class="contact-page-content">
+    <h2>Contactez-nous</h2>
+    <p>Nous sommes toujours heureux de recevoir vos questions, pour contacter le <strong>developpeur</strong> veiller utiliser l un des methode qui vous convient</p>
+
+    <div class="contact-container">
+<form id="contact-form" class="fade-pro" action="VOTRE_URL_FORMSPREE" method="POST">
+                <div class="form-group">
+                <label for="name">Votre Nom :</label>
+                <input type="text" id="name" name="name" required aria-label="Votre Nom">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Votre Email :</label>
+                <input type="email" id="email" name="email" required aria-label="Votre Email">
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Sujet :</label>
+                <input type="text" id="subject" name="subject" required aria-label="Sujet du message">
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message :</label>
+                <textarea id="message" name="message" rows="6" required aria-label="Votre Message"></textarea>
+            </div>
+
+            <button type="submit" id="submit-contact">Envoyer le Message</button>
+            <p id="form-message" class="hidden"></p>
+        </form>
+
+        <div class="contact-info fade-pro">
+            <h3>Autres Moyens</h3>
+            <p><strong>Email Principal :</strong> <a href="mailto:support@smartinfo.com">support@smartinfo.com</a></p>
+            <p><strong>Téléphone :</strong> +228 98 34 70 18 (Support Lundi - Dimanche)</p>
+            
+            <div class="social-links">
+                <a href="https://www.instagram.com/eli_webdev/" aria-label="Lien instagram"  target="_blank">Instagram</a> | 
+<a href="https://wa.me/22898347018" target="_blank" aria-label="Lien WhatsApp">WhatsApp</a>            </div>
+
+            <p style="margin-top: 20px;">*Les réponses par email peuvent prendre jusqu'à 48 heures.</p>
+        </div>
+    </div>
+</section>
+
+
+<script src="style.js"></script>
+</body>
+</html>

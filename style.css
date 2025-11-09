@@ -1,0 +1,2103 @@
+body {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400; 
+    line-height: 1.6; 
+    color: #1F1F1F; 
+    padding: 0;
+    overflow-x: hidden;
+    margin: 0;
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-in-out;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+#cookie-banner {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #222;
+    color: #fff;
+    padding: 12px;
+    display: flex; 
+    justify-content: center;
+    gap: 10px;
+    z-index: 2000;
+}
+
+#cookie-banner button {
+    background: #007bff;
+    border: none;
+    padding: 7px 12px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+#preloader-overlay {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #ffffff; 
+    z-index: 100000000; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        opacity: 1;
+    visibility: visible;
+    transition: opacity 0.5s ease-out, visibility 0.5s step-end;
+}
+
+#preloader-overlay.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+.loader {
+    display: flex;
+    gap: 8px;
+}
+.loader span {
+    width: 13px;
+    height: 13px;
+    background: #000000; 
+    border-radius: 50%;
+    animation: bounce 1.4s infinite ease-in-out both;
+}
+.loader span:nth-child(1) { animation-delay: -0.32s; }
+.loader span:nth-child(2) { animation-delay: -0.16s; }
+
+@keyframes bounce {
+    0%, 80%, 100% { transform: scale(0); }
+    40% { transform: scale(1); }
+}
+h1, h2, h3, .meteo-value {
+    font-weight: 800;
+    color: #000000; 
+}
+.lucide-menu{
+    display: none;
+}
+.active{
+    border-bottom: 2px solid #101010 ;
+}
+nav a {
+    font-weight: 600; 
+}
+.citation-text {
+    font-style: italic;
+    font-size: 1.1em;
+}
+.navbar{
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    background-color:white;
+    top: 0;
+    left: 0;
+    z-index: 1000000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+.nav ul a{
+    text-decoration: none;
+    color: #0D1B2A;
+}
+.nav ul a:hover {
+    border-bottom: 1px solid #000000;
+}
+.dons {
+    display: flex;
+    gap: 30px;
+}
+.dons button{
+    padding: 8px;
+    width: 106px;
+    color: white;
+    background-color: #1F1F1F;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 30px;
+}
+.dons button:hover{
+    background-color: #101010;
+}
+.dons li a{
+     text-decoration: none;
+    color: #0D1B2A;
+}
+.dons li {
+    list-style: none;
+}
+.hero{
+    margin-top: 70px;
+    padding-top: 80px;
+    box-sizing: border-box;
+    justify-content: space-evenly;
+    padding: 20px;
+    display: flex;
+    width: 100%;
+    height: 70vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 10px;
+    background-image: url(pexels-jahoo-388415.jpg);
+}
+
+.hero .btn-actu{
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background: black;
+    padding: 10px;
+    cursor: pointer;
+}
+.hero-content{
+    margin-top: 40px;
+    padding-top: 100px;
+}
+.hero h1{
+    color: white;
+    font-size: 30px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+.meteos{
+    margin-top: 10px;
+    padding-top: 60px;
+}
+.hero .meteo-card{
+    margin-top: 25px;
+    width: 50vh;
+    height: 50vh;
+    text-align: center;
+    border-radius: 10px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(255, 255, 255, 0.273);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.hero .meteo-info{
+    text-align: start;
+    margin-top: 50px;
+    background-color: rgb(240, 239, 239);
+    flex-grow: 1;
+    padding: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+.hero .meteo-info p{
+    margin-top: -15px;
+}
+.im .fa-solid{
+    margin-top: 20px;
+    color: yellow;
+    font-size: 80px;
+}
+.Actu{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    gap: 30px;
+}
+.actu-card{
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.278);
+    height: auto;
+}
+.actu-card .img img{
+    width: 40vh;
+    border-radius: 2px;
+        object-fit: cover; /* garde le ratio */
+  filter: contrast(1.1) saturate(1.2) sharpen(1);
+}
+.actu-card .info{
+    width: 40vh;
+    display: flex; 
+    flex-direction: column; 
+    height: auto; /* Supprime toute hauteur fixe */
+}
+.actu-card .info p{
+    flex-grow: 1; /* Pousse le bouton vers le bas */
+    margin-top: -10px;
+}
+.actu-card .info a button{
+    padding: 10px;
+    border: 2px solid #0D1B2A;
+    border-radius: 10px;
+    background-color:transparent;
+    color:black;
+    width: 12vh;
+    cursor: pointer;
+    height: 5vh;
+}
+.footer1{
+        background-color: #0D1B2A; 
+color: #ffffffbc;
+    border-top: 1px solid #000000;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.footer1 .logos h1 h2 h3 h4 h5{
+color: #FFF;
+}
+.footer1 .logos .lo{
+    color:#fff;
+}
+.footer1 .center .abo{
+color: #FFF;}
+.footer1 .center .links{
+    flex-wrap: wrap;
+    text-align: start;
+}
+.footer1 .logos h1{
+    font-size: 25px;
+}
+.footer1 .center .links .texte{
+    margin-left: 40px;
+    margin-top: 10px;
+}
+.footer1 .center .links .texte p{
+    margin-top: -20px;
+    color: #FFF;
+}
+.footer1 .center .links ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+.footer1 .center .links ul li a{
+    text-decoration: none;
+    color:#FFF;
+    font-size: 20px;
+}
+.footer1 .center .links ul li a:hover{
+    border-bottom: 1px solid #000000;
+}
+.footer1 .loc{
+    width: 40vh;
+    border:  1px solid#000000;
+}
+.footer1 .logos p{
+    margin-top: -25px;
+}
+.footer1 .logos i{
+    font-size: 22px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.footer2{
+    display: flex;
+    justify-content: space-between;
+        background-color: #08101a; 
+    color: rgba(255, 255, 255, 0.677);
+    padding: 2px;
+    align-items: center;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+.footer2 .links{
+    gap: 20px;
+    display: flex;
+}
+.footer2 .links a{
+    text-decoration: none;
+}
+.footer2 .links a:hover{
+    text-decoration:underline ;
+}
+.actualites-section {
+    margin-top: 60px;
+    padding: 60px 5%;
+    background-color: #F4F4F9;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.section-title {
+    font-size: 36px;
+    font-weight: 800;
+    color: #0D1B2A;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.featured-article {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden; 
+    margin-bottom: 40px;
+}
+.featured-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover; 
+}
+.featured-content {
+    padding: 25px;
+}
+.featured-content h3 {
+    font-size: 28px;
+    color: #0D1B2A;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+.featured-content p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+.featured-content .read-more {
+    color: #00C4FF;
+    text-decoration: none;
+    font-weight: 600;
+}
+.featured-content .read-more:hover {
+    text-decoration: underline;
+}
+.articles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+.article-card {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+.article-card:hover {
+    transform: translateY(-5px);
+}
+.card-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.card-info {
+    padding: 20px;
+}
+.card-info h4 {
+    font-size: 20px;
+    color: #0D1B2A;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+.category-tag {
+    display: inline-block;
+    background-color: #E0F7FA;
+    color: #00C4FF;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+.date {
+    font-size: 13px;
+    color: #888;
+    margin-top: 10px;
+    display: block;
+}
+.more-articles {
+    text-align: center;
+}
+.btn-primary { 
+    background-color: #00C4FF; 
+    color: white;
+    padding: 12px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    border: none;
+    font-size: 16px;
+}
+.btn-primary:hover {
+    background-color: #00A9DB;
+}
+
+
+/* --- MEDIA QUERY pour les Mobiles (max-width: 768px) --- */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column; 
+        height: auto; 
+        padding: 40px 10px;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    .footer1 .loc{
+        display: none;
+    }
+    .hero h1 {
+        font-size: 14px; 
+        margin-bottom: 20px;
+    }
+    .hero .meteo-card {
+        width: 30vh;
+        height: 30vh;
+        margin-top: 30px;
+        min-height: 400px; 
+        display: none;
+    }
+    .hero .meteo-info {
+        text-align: center; 
+    }
+    .featured-article {
+        flex-direction: row; 
+        text-align: left;
+    }
+    .featured-img {
+        width: 60%; 
+        height: auto; 
+    }
+    .featured-content {
+        flex: 1;
+        padding: 30px;
+    }
+    .featured-content h3 {
+        font-size: 32px;
+    }
+    .navbar .nav{
+        display: none;
+    }
+    .lucide-menu{
+        display: block;
+    }
+    .dons li, .dons button { 
+        display: none; 
+    }
+    .navbar .nav.active-mobile-menu {
+        display: flex; 
+        flex-direction: column; 
+        
+        position: fixed; 
+                height: 100vh;
+        
+        top: 0; 
+        left: 0;
+        width: 100%;
+                z-index: 9999; 
+                background-color: #f8f8f8;
+                padding-top: 80px;
+        box-shadow: none; 
+                justify-content: flex-start; 
+        align-items: center;
+    }
+    .Actu {
+        justify-content: center; 
+    }
+    .actu-card {
+        width: 90%; 
+    }
+    .actu-card .img img, 
+    .actu-card .info {
+        width: 100%;
+        height: auto; 
+    }
+    .footer1 {
+        flex-direction: column; 
+        gap: 30px;
+        text-align: center;
+    }
+    .footer1 .center .links ul {
+        justify-content: center;
+        padding: 0;
+    }
+    .footer1 .center .links .texte {
+        margin-left: 0;
+    }
+    .footer2 {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 10px;
+        padding: 10px 15px;
+    }
+    .footer2 .links {
+        flex-direction: column;  
+        gap: 5px;
+    }
+    
+    .navbar .nav ul li {
+        width: 100%; 
+        margin: 10px 0; 
+    }
+
+    .navbar .nav ul li a {
+        display: block; 
+        padding: 10px 20px; 
+    }
+
+    .navbar .nav ul li a:hover {
+        background-color: #f0f0f0; 
+        border-bottom: none; 
+    }
+
+    
+    .navbar .nav ul {
+        flex-direction: column; 
+        gap: 0; 
+        width: 100%; 
+        padding: 0; 
+        margin: 0; 
+        text-align: start; 
+    }
+body{
+    overflow-x: hidden;
+}
+}
+
+
+
+/* / meteooooooooooooooooooooooooooooo */
+main{
+padding: 30px;
+    background-color: #F4F4F9;
+    height: auto;
+}
+.weather-card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    width: 260px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+#weather-info {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+
+
+.health-card {
+    background: #fff;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    width: 260px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+.health-card h2{
+    line-height: 0.8;
+}
+
+.health-card p{
+    color: rgb(90, 173, 90);
+    line-height: 0.8;
+}
+.meteos{
+    display: flex;
+    gap: 20px;
+}
+#weather-map{
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+
+
+/*///grapppppppp//*/
+#forecast {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.forecast-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.forecast-day {
+  background: #ffffff20;
+  padding: 10px;
+  border-radius: 12px;
+  width: 100px;
+  backdrop-filter: blur(5px);
+}
+
+
+
+.search-meteo #ville{
+    margin-top: 5px;
+    padding: 7px;
+    width: 30%;
+    border-radius: 5px;
+    border: none;
+    box-shadow: 2px 2px 3px 2px rgba(41, 41, 41, 0.166);
+}
+.search-meteo #ville:focus{
+    border: none;
+
+}
+.search-meteo #btn-search{
+    padding: 7px;
+    border-radius: 5px;
+    border: none;
+        box-shadow: 2px 2px 3px 2px rgba(41, 41, 41, 0.071);
+        background-color:white;
+
+}
+
+
+.suggestions-box {
+  position: absolute;
+  background: white;
+  width: 20%;
+  border: 1px solid #ddd;
+  margin-top: 2px;
+  border-radius: 6px;
+  max-height: 180px;
+  overflow-y: auto;
+  z-index: 100;
+  font-size: 14px;
+}
+
+.suggestion-item {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.suggestion-item:hover {
+  background: #f1f1f1;
+}
+
+
+
+.quiz-section {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 50vh;
+}
+
+.quiz-question {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.quiz-section button {
+  display: block;
+  width: 50vh;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.quiz-menu button {
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+.quiz-menu button:disabled {
+  cursor: not-allowed;
+  opacity: 0.9;
+}
+
+
+#quiz-result {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+
+.quiz-menu {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 15px;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+
+.quiz-menu button {
+
+  padding: 10px;
+  width: 50vh;
+  margin: 5px 0;
+  font-size: 16px;
+  transition: 0.3s;
+  border-radius: 6px;
+    border: none;
+    box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.069);
+
+}
+
+.option-btn {
+    display: flex;
+    flex-direction: column;
+  padding: 10px;
+      box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.142);
+  width: 50vh;
+  margin: 5px 0;
+  font-size: 16px;
+  transition: 0.3s;
+  border-radius: 6px;
+  border: none;
+  text-align: center;
+  
+}
+.Quiz-card{
+    margin-top: 20px;
+          box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.381);
+    border:none;
+    width: 50vh;
+    padding: 10px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    transition: ease-in 0.5s;
+    justify-content: center;
+}
+.Quiz-card:hover{
+    transform: scaleX(1.01);
+}
+/* ===============================================================
+   SECTION ACTUALITÉS (CSS Statique)
+   =============================================================== */
+.video-news {
+    width: 100%;
+    margin-top: 40px;
+    text-align: center;
+    padding: 20px;
+}
+
+.video-news h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 2em;
+    color: #0D1B2A; 
+}
+
+
+.coint .cadre {
+    width: 50vh; 
+    height: 30vh;
+    flex-shrink: 0; 
+    overflow: hidden; 
+}
+
+.coint  iframe {
+     width: 50vh; 
+    height: 30vh;
+    display: block; 
+    border: none;
+}
+
+.coint{
+    justify-content: center;
+    display: flex;
+    gap: 30px;
+}
+
+#mobile-blocker {
+    display: none; 
+}
+
+
+@media (max-width: 912px) {
+    #mobile-blocker {
+        /* Fixe la div pour qu'elle recouvre tout */
+        display: flex;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+                z-index: 999999999;
+        background-color: rgba(255, 255, 255, 0.95); /* Fond blanc semi-transparent */
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .message-box {
+        background-color: #F8D7DA; /* Rouge pâle pour l'alerte */
+        color: #721C24; /* Texte rouge foncé */
+        border: 2px solid #F5C6CB;
+        border-radius: 10px;
+        padding: 30px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        max-width: 70%;
+        margin-right: 40px;
+    }
+    
+    .message-box h2 {
+        margin-top: 0;
+        color: #B30000;
+    }
+    
+    body > *:not(#mobile-blocker) {
+        display: none !important;
+    }
+}
+
+.hero2 {
+    /* Assure que la section commence sous le navbar fixe */
+    padding-top: 60px; 
+    background-color: #f8f8f8; /* Fond légèrement cassé pour le confort visuel */
+    padding-bottom: 80px;
+}
+
+.afique {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.afique .big {
+    text-align: center;
+    font-size: 2.5em;
+    color: #0D1B2A; 
+    margin-bottom: 50px;
+    border-bottom: 3px solid rgb(2, 103, 2); 
+    padding-bottom: 10px;
+}
+
+.afique > p {
+    text-align: center;
+    font-size: 1.1em;
+    font-style: italic;
+    margin-bottom: 40px;
+    color: #4A4A4A;
+}
+
+.story {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* 1. La Ligne Verticale Centrale */
+.story::after {
+    content: '';
+    position: absolute;
+    width: 4px; /* Épaisseur de la ligne */
+    background-color: #D3D3D3; /* Gris clair */
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -2px;
+}
+
+/* Les points de la timeline sont les chapitres (h3) */
+.story h3 {
+    padding: 10px 40px;
+    position: relative;
+    width: 50%;
+    box-sizing: border-box;
+    margin-bottom: 50px;
+    font-size: 1.6em;
+    color: rgb(2, 103, 2); /* Vert foncé pour les titres de chapitre */
+    font-weight: 800;
+}
+
+.story h3:nth-of-type(odd) {
+    /* Chapitres impairs (1, 3, 5) à gauche */
+    left: 0;
+    padding-right: 60px; 
+    text-align: right;
+}
+
+.story h3:nth-of-type(even) {
+    /* Chapitres pairs (2, 4, 6) à droite */
+    left: 50%;
+    padding-left: 60px;
+    text-align: left;
+}
+
+/* Les contenus (p, ul) sont positionnés avec leur h3 */
+.story h3 ~ p,
+.story h3 ~ ul,
+.story h3 ~ h4 {
+    padding: 0 40px;
+    position: relative;
+    width: 50%;
+    box-sizing: border-box;
+    margin-top: -30px; /* Remonter légèrement sous le titre */
+    margin-bottom: 30px;
+}
+
+/* Alignement du contenu à gauche */
+.story h3:nth-of-type(odd) ~ p,
+.story h3:nth-of-type(odd) ~ ul,
+.story h3:nth-of-type(odd) ~ h4 {
+    left: 0;
+    padding-right: 60px;
+    text-align: right;
+}
+
+/* Alignement du contenu à droite */
+.story h3:nth-of-type(even) ~ p,
+.story h3:nth-of-type(even) ~ ul,
+.story h3:nth-of-type(even) ~ h4 {
+    left: 50%;
+    padding-left: 60px;
+    text-align: left;
+}
+
+/* Style des Sous-Titres (h4) - Les Cartes Thématiques */
+.story h4 {
+    font-size: 1.2em;
+    color: #0D1B2A;
+    font-weight: 600;
+    margin-top: 20px;
+    border-bottom: 1px dashed #A9A9A9;
+    padding-bottom: 5px;
+}
+
+
+/* 2. Les Points (Cercles/Icônes) sur la ligne */
+.story h3::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: rgb(26, 150, 26); /* Vert vif */
+    border: 4px solid #fff; 
+    top: 20px;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.story h3:nth-of-type(odd)::after {
+    right: -13px; 
+}
+
+.story h3:nth-of-type(even)::after {
+    left: -13px; 
+}
+
+.story ul {
+    list-style-type: none; 
+    padding-left: 0;
+}
+
+.story ul li {
+    padding-left: 1.5em; 
+    position: relative;
+    margin-bottom: 8px;
+}
+
+.story ul li::before {
+    content: "●";
+    color: rgb(15, 202, 15); 
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1.5em;
+}
+
+.story p strong, .story ul strong {
+    color: rgb(18, 109, 18); 
+    font-weight: bold;
+}
+
+@media (max-width: 900px) {
+    .story::after {
+        left: 20px; 
+    }
+
+    .story h3,
+    .story h3 ~ p,
+    .story h3 ~ ul,
+    .story h3 ~ h4 {
+        width: 100%;
+        padding-left: 60px; 
+        padding-right: 20px;
+        text-align: left !important; 
+    }
+
+    .story h3:nth-of-type(odd),
+    .story h3:nth-of-type(even) {
+        left: 0; 
+    }
+
+    .story h3::after {
+        left: 10px; 
+    }
+
+    .story h3:nth-of-type(odd)::after,
+    .story h3:nth-of-type(even)::after {
+        left: 10px; /* S'assurer que le point reste sur la ligne de gauche */
+        right: auto;
+    }
+}
+
+@keyframes fade-inanimation{
+from{
+    opacity: 0;
+}
+to{
+    opacity: 1;
+}
+}
+.fade-ino{
+animation-name: fade-inanimation;
+animation-duration: 1.5s;
+animation-timing-function: ease-in; 
+    animation-fill-mode: forwards;   
+    opacity: 0;
+}
+
+
+.categories-panel {
+    background-color: #0D1B2A; 
+    color: #fff; 
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.categories-panel h2 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    font-weight: 300; 
+}
+
+.categories-nav {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.category-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex; /* Utilisation de Flexbox pour aligner les éléments */
+    flex-wrap: wrap; /* Permet de passer à la ligne si l'écran est trop petit */
+    justify-content: center; /* Centre les boutons horizontalement */
+}
+
+.category-item {
+    margin: 5px 10px;
+    transition: transform 0.2s, box-shadow 0.2s; 
+}
+
+.category-item a {
+    display: block;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    padding: 10px 20px;
+    border: 2px solid #6B7B8C; /* Bordure gris clair */
+    border-radius: 50px; /* Bords très arrondis (style "pilule") */
+    background-color: transparent;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+/* -------------------------------------------
+   ------------------------------------------- */
+
+.category-item a:hover,
+.category-item.active a {
+    background-color: rgb(26, 150, 26); /* Vert vif d'activation */
+    border-color: rgb(26, 150, 26);
+    color: #0D1B2A; /* Texte sombre sur fond clair */
+    box-shadow: 0 4px 10px rgba(26, 150, 26, 0.4);
+}
+
+/* Effet de pression au clic */
+.category-item a:active {
+    transform: scale(0.98);
+}
+
+/* =================================================================
+   SECTION ASIE / ROUTE DE LA SOIE (STYLE MINIMALISTE PRO)
+   ================================================================= */
+
+.hero-asie {
+    /* Fond blanc/très clair pour une lisibilité maximale */
+    background-color: #ffffff; 
+    padding: 60px 20px 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.asie-intro {
+    text-align: center;
+    margin-bottom: 70px;
+    /* Ligne simple pour la séparation du titre principal */
+    border-bottom: 2px solid #DDDDDD; 
+    padding-bottom: 20px;
+}
+
+.asie-intro h1 {
+    font-family: 'Georgia', serif; /* Utilisation d'une police serif pour le côté "grand titre" */
+    font-size: 3.5em;
+    color: #0D1B2A; 
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.asie-intro p {
+    font-size: 1.15em;
+    font-style: italic;
+    color: #555555;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* -------------------------------------------
+   Conteneur Flex (Les Colonnes de Contenu)
+   ------------------------------------------- */
+.route-de-la-soie-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px; 
+    justify-content: space-between; /* Équilibre l'espace entre les éléments */
+}
+
+.route-point {
+    background-color: transparent; /* Pas de fond de boîte */
+    padding: 0;
+    
+    /* Utilisation des 2/5 de l'espace pour une mise en page asymétrique */
+    width: calc(50% - 20px); 
+    min-width: 300px; 
+    
+    border-left: 5px solid #E0E0E0; /* Grande bordure verticale subtile à gauche */
+    padding-left: 20px;
+}
+
+.route-point h2 {
+    font-size: 1.6em;
+    color: #0D1B2A; 
+    /* Pas de bordure en bas, juste de l'espace */
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.route-point p, .route-point li {
+    line-height: 1.7;
+    color: #333333;
+    font-size: 1.05em;
+}
+
+/* Style des listes pour les puces */
+.route-point ul {
+    list-style-type: none; 
+    padding-left: 0;
+    margin-top: 15px;
+}
+.route-point li {
+    padding-left: 1.5em;
+    position: relative;
+    margin-bottom: 8px;
+}
+.route-point li::before {
+    content: "→"; /* Puces personnalisées */
+    color: #4CAF50; /* Couleur verte pour l'accent */
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1.5em;
+}
+
+
+/* -------------------------------------------
+   Styles des Boîtes de Faits (Figures) - Maintenant très minimalistes
+   ------------------------------------------- */
+
+.route-point .fact-box {
+    margin: 20px 0;
+    padding: 15px;
+    /* Fond légèrement grisé pour séparer de l'article */
+    background-color: #F9F9F9; 
+    border-radius: 4px;
+    border-left: 5px solid #4CAF50; /* Ligne verte pour l'accent */
+}
+
+.route-point .fact-box img {
+    /* Utilisation de "filtres" CSS avancé si vous le souhaitez */
+    filter: grayscale(80%);
+    width: 100%;
+    height: 80%;
+    border-radius: 4px;
+}
+
+.route-point figcaption {
+    font-size: 0.9em;
+    font-style: italic;
+    text-align: center;
+    color: #666;
+    padding-top: 8px;
+}
+
+
+/* -------------------------------------------
+   Media Query pour Mobile (Responsive)
+   ------------------------------------------- */
+@media (max-width: 768px) {
+    .route-de-la-soie-container {
+        gap: 30px;
+    }
+    .route-point {
+        width: 100%; 
+        padding-left: 15px; /* Réduction du padding sur mobile */
+    }
+}
+/* =================================================================
+   SECTION SCIENCE & INNOVATION (Ligne du Temps Moderne)
+   ================================================================= */
+.hero-science {
+    background-color: #F8F9FA; /* Fond très clair, presque blanc */
+    padding: 80px 20px;
+}
+
+.science-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.science-container h1 {
+    font-size: 3em;
+    text-align: center;
+    color: #1A5276; /* Bleu sombre pour le thème Science */
+    margin-bottom: 20px;
+}
+
+.intro-science {
+    text-align: center;
+    font-style: italic;
+    color: #6C757D;
+    margin-bottom: 50px;
+}
+
+/* -------------------------------------------
+   La Ligne du Temps Verticale (Le Fil Conducteur)
+   ------------------------------------------- */
+
+.timeline-science {
+    position: relative;
+    padding-left: 20px; /* Espace pour la ligne verticale */
+}
+
+/* La Ligne Verticale (CSS Avancé : pseudo-élément) */
+.timeline-science::before {
+    content: '';
+    position: absolute;
+    width: 3px;
+    background-color: #A9D18E; /* Vert pâle, doux */
+    top: 0;
+    bottom: 0;
+    left: 0; /* Ligne alignée sur la gauche */
+}
+
+/* -------------------------------------------
+   Les Événements (Les Chapitres)
+   ------------------------------------------- */
+
+.timeline-event {
+    margin-bottom: 40px;
+    position: relative;
+    padding-left: 25px; /* Décalage du contenu */
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    padding: 20px 20px 20px 40px;
+}
+
+.timeline-event:hover {
+    /* Léger zoom en survol */
+    transform: translateY(-2px); 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.timeline-event h2 {
+    font-size: 1.5em;
+    color: #0D1B2A;
+    border-bottom: 2px solid #E9ECEF;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+/* Le point d'ancrage sur la ligne (CSS Avancé : pseudo-élément) */
+.timeline-event::before {
+    content: '';
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background-color: #4CAF50; /* Point Vert Vif */
+    border: 3px solid #F8F9FA; /* Anneau extérieur blanc */
+    border-radius: 50%;
+    left: -8px; /* Positionné juste sur la ligne */
+    top: 30px;
+    z-index: 1;
+}
+
+/* -------------------------------------------
+   Contenu des Événements
+   ------------------------------------------- */
+
+.key-facts {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 15px;
+    border-top: 1px dashed #E9ECEF;
+    padding-top: 10px;
+}
+
+.key-facts li {
+    padding-left: 1.5em;
+    position: relative;
+    margin-bottom: 5px;
+    font-size: 0.95em;
+}
+
+.key-facts li::before {
+    content: "•";
+    color: #4CAF50;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1.5em;
+}
+
+.fact-box-science {
+    margin: 15px 0;
+    padding: 10px;
+    background-color: #E6F7FF;
+    border-left: 5px solid #1A5276; 
+    border-radius: 4px;
+}
+
+.fact-box-science img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+
+}
+
+
+/* =================================================================
+   BLOC DE CONCLUSION DES HISTOIRES
+   ================================================================= */
+.story-conclusion {
+    max-width: 700px;
+    margin: 60px auto 20px auto;
+    padding: 30px;
+    background-color: #E8F5E9; 
+    border-radius: 10px;
+    border-left: 5px solid #4CAF50; 
+    text-align: center;
+}
+
+.story-conclusion h3 {
+    color: #0D1B2A;
+    font-size: 1.6em;
+    margin-bottom: 15px;
+}
+
+.story-conclusion p {
+    font-size: 1.1em;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* -------------------------------------------
+   Styles des Boutons (CTA)
+   ------------------------------------------- */
+
+.cta-scroll-up {
+    /* Style de base des boutons */
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 5px;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1em;
+}
+
+.cta-scroll-up[data-target-filter] {
+    background-color: #4CAF50; /* Vert vif */
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(76, 175, 80, 0.4);
+}
+
+.cta-scroll-up[data-target-filter]:hover {
+    background-color: #388E3C; /* Vert plus sombre au survol */
+    transform: translateY(-2px);
+}
+
+/* Bouton secondaire (Retour en haut) */
+.cta-scroll-up.back-to-top {
+    background-color: #fff;
+    color: #0D1B2A;
+    border: 1px solid #BBDEFB; /* Bordure discrète */
+}
+
+.cta-scroll-up.back-to-top:hover {
+    background-color: #ECEFF1;
+}
+
+
+/* ===============================================================
+   SECTION QUIZ
+   =============================================================== */
+#quiz-section {
+    padding: 60px 20px;
+    background-color: #F8F8F8; 
+}
+
+.quiz-box {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+#quiz-title {
+    text-align: center;
+    color: #4CAF50; /* Accent vert de votre thème */
+    margin-bottom: 30px;
+    font-size: 2.2em;
+    border-bottom: 2px solid #EEE;
+    padding-bottom: 10px;
+}
+
+/* Style des cartes de questions */
+.question-card {
+    background-color: #FAFAFA;
+    border: 1px solid #E0E0E0;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.question-card p {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #0D1B2A;
+    margin-bottom: 15px;
+}
+
+.answer-option {
+    display: block; 
+    margin: 8px 0;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.answer-option:hover {
+    background-color: #E8F5E9; 
+}
+
+.answer-option input[type="radio"] {
+    margin-right: 10px;
+}
+#submit-quiz-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: #0D1B2A; 
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+    margin-top: 30px;
+}
+
+#submit-quiz-btn:hover {
+    background-color: #213547;
+    transform: translateY(-2px);
+}
+
+.result-area {
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 1.3em;
+    font-weight: bold;
+}
+
+/* Couleurs des résultats */
+.result-area.correct {
+    background-color: #E8F5E9; /* Vert clair */
+    color: #4CAF50; /* Vert fort */
+}
+
+.result-area.incorrect {
+    background-color: #FFEBEE; /* Rouge clair */
+    color: #F44336; /* Rouge fort */
+}
+
+
+
+.answer-option.is-correct {
+    background-color: #DCECC9 !important; 
+    color: #388E3C;
+    border: 1px solid #388E3C;
+}
+
+.answer-option.is-incorrect {
+    background-color: #F8DCDC !important; 
+    color: #D32F2F;
+    border: 1px solid #D32F2F;
+}
+
+.question-card .is-correct:hover,
+.question-card .is-incorrect:hover {
+    background-color: inherit !important;
+    cursor: default;
+}
+
+.question-card .is-correct input[type="radio"],
+.question-card .is-incorrect input[type="radio"] {
+    opacity: 0.5;
+}
+
+/*////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////
+                   CITATION 
+/////////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////*/
+
+
+/* ===============================================================
+   PAGE CITATIONS
+   =============================================================== */
+#citation-page {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Georgia', serif;
+}
+
+/* -------------------------------------------
+   Contrôles (Filtres et Bouton Aléatoire)
+   ------------------------------------------- */
+.citation-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    flex-wrap: wrap; 
+    gap: 20px;
+}
+
+.filter-btn, #random-quote-btn {
+    font-family: Arial, sans-serif;
+}
+
+.citation-filter-nav {
+    display: flex;
+    gap: 10px;
+}
+
+.filter-btn {
+    padding: 8px 15px;
+    border: 1px solid #BBDEFB;
+    background-color: #fff;
+    color: #0D1B2A;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background-color: #4CAF50; /* Vert d'accent */
+    color: #fff;
+    border-color: #4CAF50;
+}
+
+#random-quote-btn {
+    padding: 10px 20px;
+    background-color: #0D1B2A;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+#random-quote-btn:hover {
+    background-color: #213547;
+    transform: translateY(-1px);
+}
+
+/* -------------------------------------------
+   Bloc de la Citation du Jour (Grande Carte)
+   ------------------------------------------- */
+.quote-card-large {
+    background-color: #E8F5E9; /* Vert très pâle */
+    padding: 50px 40px;
+    border-left: 5px solid #4CAF50;
+    margin-bottom: 50px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.quote-card-large .quote-text {
+    font-size: 2.4em; 
+    font-style: italic;
+    color: #333;
+    margin-bottom: 20px;
+    line-height: 1.3;
+    position: relative;
+}
+
+/* Effet de guillemets géants */
+.quote-card-large .quote-text::before {
+    content: '“';
+    font-size: 6em; 
+    color: rgba(76, 175, 80, 0.2); 
+    position: absolute;
+    top: -40px;
+    left: -20px;
+    line-height: 0.5;
+    z-index: 1;
+}
+.quote-card-large .quote-text::after {
+    content: '”';
+    font-size: 6em; 
+    color: rgba(76, 175, 80, 0.2); 
+    position: absolute;
+    right: -20px;
+    bottom: -40px;
+    line-height: 0.5;
+    z-index: 1;
+}
+.quote-card-large .quote-text p {
+    position: relative;
+    z-index: 2; 
+}
+
+.quote-card-large .quote-author {
+    display: block;
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #0D1B2A;
+    margin-top: 10px;
+}
+
+/* Animation pour la carte du jour */
+.quote-card-large.fading {
+    animation: fade-in-out 0.5s ease-in-out;
+}
+
+@keyframes fade-in-out {
+    0% { opacity: 0.5; transform: scale(0.98); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+/* -------------------------------------------
+   Grille des Petites Cartes
+   ------------------------------------------- */
+.quotes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 30px;
+}
+
+.quote-card-small {
+    padding: 25px;
+    border: 1px solid #EEE;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+}
+
+.quote-card-small:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.quote-card-small p {
+    font-style: italic;
+    margin-bottom: 10px;
+    color: #555;
+    min-height: 70px;
+}
+.quote-card-small cite {
+    display: block;
+    text-align: right;
+    font-size: 0.9em;
+    font-weight: bold;
+    color: #4CAF50;
+}
+
+/* Réactivité */
+@media (max-width: 600px) {
+    .citation-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .citation-filter-nav {
+        justify-content: center;
+        margin-bottom: 15px;
+    }
+    .quote-card-large .quote-text {
+        font-size: 1.8em;
+    }
+}
+
+
+/* ========================================================== */
+/* STYLES GÉNÉRAUX DE LA PAGE CONTACT               */
+/* ========================================================== */
+
+.contact-page-content {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-page-content h2 {
+    text-align: center;
+    color: var(--text-color);
+    margin-bottom: 30px;
+}
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 40px;
+    margin: 40px 0;
+}
+
+/* Style des deux colonnes (Formulaire et Infos) */
+#contact-form, .contact-info {
+    flex: 1; 
+    min-width: 300px; 
+    padding: 30px;
+    border-radius: 12px;
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+/* Style de la colonne d'informations alternatives */
+.contact-info h3 {
+    color: var(--accent-color);
+    margin-top: 0;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+.contact-info p {
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+.contact-info a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+.social-links a {
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+/* ========================================================== */
+/* STYLES DES ÉLÉMENTS DU FORMULAIRE                */
+/* ========================================================== */
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    box-sizing: border-box; 
+        border-color: 5px solid #9d9c9c;
+    background-color: var(--background-color); 
+    color: var(--text-color);
+        box-shadow: 0 0 0 3px rgba(76, 175, 79, 0.243); /* Utilisation de la couleur accent */
+    font-size: 16px;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--accent-color);
+    /* Optionnel: pour le thème clair, un léger fond */
+    background-color: var(--card-background); 
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1); /* Utilisation de la couleur accent */
+}
+
+/* Style du bouton d'envoi */
+#submit-contact {
+    display: block; /* Prend toute la largeur si possible */
+    width: 100%;
+    padding: 14px;
+    background-color: #388e3cd6; 
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s, opacity 0.3s;
+}
+
+#submit-contact:hover {
+    background-color: #388E3C; 
+    opacity: 0.95;
+}
+
+/* Messages de validation/retour */
+#form-message {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: 600;
+}
+
+#form-message.success { 
+    color: #4CAF50; 
+    background-color: rgba(76, 175, 80, 0.1); 
+}
+
+#form-message.error { 
+    color: #f44336; 
+    background-color: rgba(244, 67, 54, 0.1); 
+}
+
+.hidden { 
+    display: none !important; 
+}
+
+
+/* ========================================================== */
+/* RÉACTIVITÉ (Mobile)                              */
+/* ========================================================== */
+
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column; /* Les colonnes passent en lignes sur mobile */
+        gap: 25px;
+    }
+    
+    /* Réduire l'espace intérieur des cartes sur mobile */
+    #contact-form, .contact-info {
+        padding: 20px;
+    }
+}
+
+
+
+
+.donation-page-content {
+    padding: 40px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.donation-header {
+    margin-bottom: 50px;
+}
+
+.title-humoristique {
+    color: var(--accent-color);
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.donation-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 40px;
+    text-align: left;
+}
+
+.donation-options, .donation-wall {
+    flex: 1; 
+    min-width: 300px; 
+    padding: 30px;
+    border-radius: 12px;
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.donation-wall h3, .donation-options h3 {
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-top: 0;
+    color: var(--accent-color);
+}
+
+/* Options de Montant (Radio-boutons stylisés) */
+.donation-amount-selector {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.donation-amount-selector input[type="radio"] {
+    display: none;
+}
+
+.donation-card {
+    display: block;
+    padding: 15px;
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.donation-amount-selector input[type="radio"]:checked + .donation-card {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 10px rgba(76, 175, 80, 0.4);
+    transform: translateY(-2px);
+}
+
+.custom-amount input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    box-sizing: border-box;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+/* Bouton CTA */
+.donation-cta {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+/* Paiement Mobile/Flooz */
+.mobile-payment-options {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+}
+
+.payment-method-card {
+    padding: 15px;
+    border: 1px dashed var(--accent-color);
+    border-radius: 8px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.payment-logo {
+    width: 80px; 
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.flooz-number-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+    font-size: 1.4em;
+    font-weight: bold;
+    color: var(--accent-color);
+}
+
+.copy-btn {
+    padding: 5px 10px;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .donation-container {
+        flex-direction: column; 
+        gap: 25px;
+    }
+    .title-humoristique {
+        font-size: 1.8em;
+    }
+}

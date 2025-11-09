@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <title>smart-meteo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="preloader-overlay">
+    <div class="loader">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+
+<header>
+    <section class="navbar">
+  <div class="logo">
+    <a href="index.html"><h1 style="cursor: pointer; margin-bottom: none;">smart</h1></a>
+  </div>
+  <div class="nav">
+    <ul>
+      <li><a href="index.html" >Accueil</a></li>
+      <li><a href="actualiter.html">Actualités</a></li>
+      <li><a href="" class="active">Meteo</a></li>
+      <li><a href="culture.html">Culture</a></li>
+      <li><a href="citation.html">Citation</a></li>
+    </ul>
+  </div>
+  <div class="dons">
+    <li><a href="contact.html">Contact</a></li>
+    <a href="dons.html"><button>Faire un Don</button></a>
+  </div>
+</section>
+
+</header>
+
+
+
+<main>
+<section class="meteos">
+    
+    <div class="left">
+         <div class="weather-card">
+        <h1>Météo à Lomé</h1>
+        <div id="weather-info">
+            Chargement...
+        </div>
+    </div>
+
+
+    <div class="health-card">
+    <h2>Santé du jour</h2>
+    <p id="hydratation"></p>
+    <p id="moustiques"></p>
+    <p id="uv"></p>
+</div>
+</div>
+
+<div class="right">
+    <div id="weather-map" style="width: 900px; height: 375px;"></div>
+    
+    <div class="search-meteo">
+  <input type="text" id="ville" placeholder="Cherche une ville...">
+  <button id="btn-search">Rechercher</button>
+</div>
+
+</div>
+
+
+</section>
+
+<section class="graphique">
+ 
+<div id="forecast">
+  <h3>Prévisions prochaines jours 📆</h3>
+  <div id="forecast-days" class="forecast-container"></div>
+</div>
+</div>
+
+</section>
+
+
+
+</main>
+
+
+
+
+<footer>
+<section class="footer1">
+    <div class="logos">
+<h1  class="lo">SMART-Info</h1 >
+<p>suis les info partout</p>
+
+<div class="icons">
+    <i class="fa-brands fa-instagram"></i>
+    <i class="fa-brands fa-tiktok"></i>
+</div>
+
+    </div>
+<div class="center">
+<div class="links">
+    <ul>
+        <li> <a href="#">about</a></li>
+                <li> <a href="#">Services</a></li>
+                        <li> <a href="#">FaQ</a></li>
+        <li> <a href="#">Support</a></li>
+                <li> <a href="#">Blog</a></li>
+    </ul>
+<div class="texte">  <h3 class="abo">About Us</h3>
+    <p>Smart Info est une plateforme culturelle dynamique <br> conçue pour présenter l'histoire mondiale de manière <br> intelligente et interactive.. <br></p></div>
+  
+</div>
+
+</div>
+<div class="loc">
+
+
+
+</div>
+</section>
+<section class="footer2">
+<div class="links">
+    <a href="#">contact@smartinfo.com</a>
+<a href="#">Mentions légales</a>
+<a href="#">Confidentialité</a>
+</div>
+<div class="legal">
+<p>© 2025 SMART-Info — Tous droits réservés.</p>
+</div>
+
+</section>
+
+
+
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="style.js"></script>
+</body>

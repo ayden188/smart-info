@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <title>smart-meteo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="preloader-overlay">
+    <div class="loader">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+
+<header>
+
+<section class="navbar">
+  <div class="logo">
+    <a href="index.html"><h1 style="cursor: pointer; margin-bottom: none;">smart</h1></a>
+  </div>
+  <div class="nav">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="actualiter.html">Actualités</a></li>
+      <li><a href="meteo.html">Meteo</a></li>
+      <li><a href="culture.html">Culture</a></li>
+      <li><a href="citation.html">Citation</a></li>
+    </ul>
+  </div>
+  <div class="dons">
+    <li><a href="contact.html">Contact</a></li>
+    <a href="dons.html"><button>Faire un Don</button></a>
+  </div>
+</section>
+</header>
+
+<body class="light-theme"> <main>
+        <section class="donation-page-content">
+            <div class="donation-header" style="margin-top: 40px;">
+                <p class="subtitle" style="font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">
+                    Bienvenue sur la page où la réalité rencontre les factures de serveur. Smart Info est gratuit, mais le café, l'électricité et les abonnements API, eux, ne le sont pas. Votre contribution, même minime, nous permet de continuer à éviter les nouilles instantanées.
+                </p>
+            </div>
+
+            <div class="donation-container">
+                
+                <div class="donation-options">
+                    <h3>Choisissez votre niveau d'héroïsme :</h3>
+                    
+                    <div class="donation-amount-selector">
+                        <input type="radio" id="don-cafe" name="donation-amount" value="5" checked>
+                        <label for="don-cafe" class="donation-card">
+                            <h4>☕ Un Café (500XOF)</h4>
+                            <p>Le strict minimum vital pour tenir 2 heures de codage de plus.</p>
+                        </label>
+
+                        <input type="radio" id="don-sandwich" name="donation-amount" value="15">
+                        <label for="don-sandwich" class="donation-card">
+                            <h4>🥪 Un Déjeuner de Luxe (15000XOF)</h4>
+                            <p>Pour un repas complet qui n'implique pas de pain rassis et de l'air.</p>
+                        </label>
+                      
+                    </div>
+                    
+
+                 
+                        <div class="payment-method-card flooz-card">
+                            <img src="./img/image (1).png" alt="Logo Flooz" class="payment-logo" >
+                            <p>Envoyez le montant souhaité via **Flooz** au numéro ci-dessous :</p>
+                            
+                            <div class="flooz-number-container">
+                                <span id="flooz-number">9X XX XX XX</span> 
+                                <button class="copy-btn" data-target="flooz-number">Copier</button>
+                            </div>
+                            
+                            <p class="instruction-note">
+                                <small>N'oubliez pas d'envoyer un email à *[Votre Email]* pour confirmer votre don et apparaître sur le Mur des Légendes !</small>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="donation-wall" style="text-align: start; ">
+                    <h3>Le Mur des Légendes (Merci pour votre générosité)</h3>
+                    <p>Grâce à des gens comme vous, nous pouvons continuer !</p>
+                    
+                    <ul id="legend-list">
+                        <li>⭐ Kofi - 5000XOF (A sauvé la base de données !)</li>
+                        <li>⭐ Marie - 1500XOF (Le meilleur sandwich de la semaine)</li>
+                        <li>⭐ Anonyme - 500XOF (Le café du miracle)</li>
+                    </ul>
+                    
+                    <div class="financial-transparency">
+                        <h4>Où va votre argent ?</h4>
+                        <ul>
+                            <li>- 60% : Frais de serveur et APIs.</li>
+                            <li>- 30% : Café et nourriture.</li>
+                            <li>- 10% : Recherche et développement.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="style.js"></script>
+
+</body>
+</html>
